@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ahmadhost.web.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="Ahmad (Julak Junior) — Android Dev &amp; Hosting Admin from Banjarbaru" width="100%"></picture></a>
+<a href="https://ahmadpanel.web.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="Ahmad (Julak Junior) — Android Dev &amp; Hosting Admin from Banjarbaru" width="100%"></picture></a>
 
 </div>
 
@@ -37,10 +37,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="03 Let's connect" width="100%"></picture>
 
 <p align="center">
-  <a href="https://ahmadhost.web.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" alt="Website: ahmadhost.web.id" height="40"></picture></a>
-  <a href="https://discord.gg/HHqGenkTpv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-discord-store-dark.svg"><img src="./assets/btn-discord-store-light.svg" alt="Ahmad Store Hosting Discord" height="40"></picture></a>
-  <a href="https://discord.gg/gAK7DG9cdh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-discord-host-dark.svg"><img src="./assets/btn-discord-host-light.svg" alt="Ahmad Hosting Discord" height="40"></picture></a>
-  <a href="https://github.com/Julakk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="GitHub: Julakk" height="40"></picture></a>
+  <a href="https://ahmadpanel.web.id/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg"><img src="./assets/btn-website-light.svg" alt="Website" height="40"></picture></a>
+  <a href="https://discord.gg/HHqGenkTpv"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-discord-dark.svg"><img src="./assets/btn-discord-light.svg" alt="Discord" height="40"></picture></a>
+  <a href="https://www.instagram.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg"><img src="./assets/btn-instagram-light.svg" alt="Instagram" height="40"></picture></a>
+  <a href="https://x.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg"><img src="./assets/btn-x-light.svg" alt="X" height="40"></picture></a>
 </p>
 
 <br>
