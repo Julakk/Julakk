@@ -22,7 +22,7 @@
 ### `03` Let's connect
 
 <p align="center">
-  <a href="https://ahmadpanel.web.id"><img src="https://img.shields.io/badge/Website-ahmadpanel.web.id-161b22?style=for-the-badge&logo=googlechrome&logoColor=c084fc" alt="Website" /></a>
+  <a href="https://ahmadhost.web.id"><img src="https://img.shields.io/badge/Website-ahmadhost.web.id-161b22?style=for-the-badge&logo=googlechrome&logoColor=c084fc" alt="Website" /></a>
   <a href="https://discord.gg/HHqGenkTpv"><img src="https://img.shields.io/badge/Discord-Ahmad%20Store%20Hosting-161b22?style=for-the-badge&logo=discord&logoColor=818cf8" alt="Discord Store" /></a>
   <a href="https://discord.gg/gAK7DG9cdh"><img src="https://img.shields.io/badge/Discord-Ahmad%20Hosting-161b22?style=for-the-badge&logo=discord&logoColor=818cf8" alt="Discord Hosting" /></a>
 </p>
